@@ -46,7 +46,7 @@
       modules = [
         ./hosts/laptop/configuration.nix
 
-        inputs.nixos-hardware.nixosModules.dell-xps-15-9510
+        inputs.nixos-hardware.nixosModules.dell-xps-15-9530
 
         inputs.noctalia-greeter.nixosModules.default
         
