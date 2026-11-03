@@ -3,7 +3,7 @@
   options.modules.nvidia.enable = lib.mkEnableOption "nvidia";
 
   imports = [
-    inputs.nixos-hardware.nixosModules.dell-xps-15-9510-nvidia
+    inputs.nixos-hardware.nixosModules.dell-xps-15-9530-nvidia
   ];
 
   config = lib.mkIf config.modules.nvidia.enable {
