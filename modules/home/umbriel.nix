@@ -45,8 +45,8 @@
     };
 
     animation = {
-      windows_in.curve = "spring 0.8,400";
-      workspaces.curve = "spring 0.8,400";
+      windows_in.curve = "spring:0.8,400";
+      workspaces.curve = "spring:0.8,400";
     };
 
     window_rule = [
