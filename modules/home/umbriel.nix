@@ -45,8 +45,8 @@
     };
 
     animation = {
-      windows_in.curve = "spring:0.8,400";
-      workspaces.curve = "spring:0.8,400";
+      windows_in.curve = "spring 0.8,400";
+      workspaces.curve = "spring 0.8,400";
     };
 
     window_rule = [
@@ -65,19 +65,19 @@
     ];
 
     keybinds = {
-      "Mod+A" = "spawn:ghostty";
-      "Mod+F" = "spawn:firefox";
-      "Mod+T" = "spawn:element-desktop";
-      "Mod+E" = "spawn:dolphin";
-      "Mod+L" = "spawn:noctalia msg session lock";
-      "Mod+Space" = "spawn:noctalia msg panel-toggle launcher";
-      "Mod+P" = "spawn:noctalia msg panel-toggle session";
-      "Mod+O" = "spawn:noctalia msg panel-toggle control-center";
+      "Mod+A"     = "spawn ghostty";
+      "Mod+F"     = "spawn firefox";
+      "Mod+T"     = "spawn element-desktop";
+      "Mod+E"     = "spawn dolphin";
+      "Mod+L"     = "spawn noctalia msg session lock";
+      "Mod+Space" = "spawn noctalia msg panel-toggle launcher";
+      "Mod+P"     = "spawn noctalia msg panel-toggle session";
+      "Mod+O"     = "spawn noctalia msg panel-toggle control-center";
 
-      "Mod+Q" = "window-close";
-      "Mod+V" = "window-toggle-floating";
-      "Mod+R" = "window-cycle-primary-extent";
-      "Mod+M" = "window-toggle-maximize";
+      "Mod+Q"     = "window-close";
+      "Mod+V"     = "window-toggle-floating";
+      "Mod+R"     = "window-cycle-primary-extent";
+      "Mod+M"     = "window-toggle-maximize";
 
       "Mod+Left"  = "window-focus-left";
       "Mod+Right" = "window-focus-right";
@@ -89,38 +89,38 @@
       "Mod+Shift+Up"    = "window-move-up";
       "Mod+Shift+Down"  = "window-move-down";
 
-      "Mod+Ctrl+Left"  = "window-modify-primary-extent:-0.1";
-      "Mod+Ctrl+Right" = "window-modify-primary-extent:0.1";
-      "Mod+Ctrl+Up"    = "window-modify-secondary-extent:-0.1";
-      "Mod+Ctrl+Down"  = "window-modify-secondary-extent:0.1";
+      "Mod+Ctrl+Left"   = "window-modify-primary-extent -0.1";
+      "Mod+Ctrl+Right"  = "window-modify-primary-extent 0.1";
+      "Mod+Ctrl+Up"     = "window-modify-secondary-extent -0.1";
+      "Mod+Ctrl+Down"   = "window-modify-secondary-extent 0.1";
 
-      "Mod+ampersand"  = "workspace-switch:1";
-      "Mod+eacute"     = "workspace-switch:2";
-      "Mod+quotedbl"   = "workspace-switch:3";
-      "Mod+apostrophe" = "workspace-switch:4";
-      "Mod+parenleft"  = "workspace-switch:5";
-      "Mod+minus"      = "workspace-switch:6";
-      "Mod+egrave"     = "workspace-switch:7";
-      "Mod+underscore" = "workspace-switch:8";
-      "Mod+ccedilla"   = "workspace-switch:9";
+      "Mod+ampersand"   = "workspace-switch 1";
+      "Mod+eacute"      = "workspace-switch 2";
+      "Mod+quotedbl"    = "workspace-switch 3";
+      "Mod+apostrophe"  = "workspace-switch 4";
+      "Mod+parenleft"   = "workspace-switch 5";
+      "Mod+minus"       = "workspace-switch 6";
+      "Mod+egrave"      = "workspace-switch 7";
+      "Mod+underscore"  = "workspace-switch 8";
+      "Mod+ccedilla"    = "workspace-switch 9";
 
-      "Mod+Shift+ampersand"  = "window-move-to-workspace:1";
-      "Mod+Shift+eacute"     = "window-move-to-workspace:2";
-      "Mod+Shift+quotedbl"   = "window-move-to-workspace:3";
-      "Mod+Shift+apostrophe" = "window-move-to-workspace:4";
-      "Mod+Shift+parenleft"  = "window-move-to-workspace:5";
-      "Mod+Shift+minus"      = "window-move-to-workspace:6";
-      "Mod+Shift+egrave"     = "window-move-to-workspace:7";
-      "Mod+Shift+underscore" = "window-move-to-workspace:8";
-      "Mod+Shift+ccedilla"   = "window-move-to-workspace:9";
+      "Mod+Shift+ampersand"  = "window-move-to-workspace 1";
+      "Mod+Shift+eacute"     = "window-move-to-workspace 2";
+      "Mod+Shift+quotedbl"   = "window-move-to-workspace 3";
+      "Mod+Shift+apostrophe" = "window-move-to-workspace 4";
+      "Mod+Shift+parenleft"  = "window-move-to-workspace 5";
+      "Mod+Shift+minus"      = "window-move-to-workspace 6";
+      "Mod+Shift+egrave"     = "window-move-to-workspace 7";
+      "Mod+Shift+underscore" = "window-move-to-workspace 8";
+      "Mod+Shift+ccedilla"   = "window-move-to-workspace 9";
 
-      "XF86AudioMute"         = { action = "spawn:noctalia msg volume-mute";     allow_when_locked = true; };
-      "XF86AudioRaiseVolume"  = { action = "spawn:noctalia msg volume-up";       allow_when_locked = true; };
-      "XF86AudioLowerVolume"  = { action = "spawn:noctalia msg volume-down";     allow_when_locked = true; };
-      "XF86MonBrightnessUp"   = { action = "spawn:noctalia msg brightness-up";   allow_when_locked = true; };
-      "XF86MonBrightnessDown" = { action = "spawn:noctalia msg brightness-down"; allow_when_locked = true; };
+      "XF86AudioMute"         = { action = "spawn noctalia msg volume-mute";     allow_when_locked = true; };
+      "XF86AudioRaiseVolume"  = { action = "spawn noctalia msg volume-up";       allow_when_locked = true; };
+      "XF86AudioLowerVolume"  = { action = "spawn noctalia msg volume-down";     allow_when_locked = true; };
+      "XF86MonBrightnessUp"   = { action = "spawn noctalia msg brightness-up";   allow_when_locked = true; };
+      "XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down"; allow_when_locked = true; };
 
-      "Print" = "spawn:grim ~/pictures/$(date +%Y-%m-%d_%H-%M-%S).png";
+      "Print" = "spawn grim ~/pictures/$(date +%Y-%m-%d_%H-%M-%S).png";
     };
   }; 
 }
