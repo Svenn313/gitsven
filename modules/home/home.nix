@@ -15,6 +15,7 @@
     ./sshConfig.nix
     ./dolphin.nix
     ./ghostty.nix
+    ./battlenet.nix
     inputs.noctalia.homeModules.default
     ];
 
@@ -35,6 +36,7 @@ programs.gh.enable                    = true;
 programs.firefox.enable               = true;
 programs.ssh.enable                   = true;
 programs.umbriel.enable               = true;
+modules.battlenet.enable               = true;
 
 services.gpg-agent.enable             = true;
 
