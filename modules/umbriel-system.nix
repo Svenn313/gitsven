@@ -6,6 +6,12 @@
   services.gnome.gnome-keyring.enable = true;
   security.pam.services.swaylock      = {};
 
+  # Upstream tests broken in the Nix sandbox (dbus-run-session) -> doCheck = false
+  programs.umbriel.portalPackage =
+    inputs.umbriel.inputs.xdg-desktop-portal-umbriel.packages.${pkgs.stdenv.hostPlatform.system}.default.overrideAttrs (_: {
+      doCheck = false;
+    });
+
   environment.systemPackages = with pkgs; [
     brightnessctl
     imagemagick
