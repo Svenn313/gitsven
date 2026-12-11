@@ -50,6 +50,7 @@ home.packages = with pkgs; [
   ripgrep
   firefox
   vlc
+  playerctl
   gcc
   bat
   networkmanagerapplet
