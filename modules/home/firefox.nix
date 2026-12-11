@@ -8,26 +8,53 @@
       name = "default";
       isDefault = true;
 
-      extensions.packages = with pkgs.nur.repos.rycee.firefox-addons; [
-        ublock-origin
-        proton-pass
-        (buildFirefoxXpiAddon {
-          pname = "proton-vpn";
-          version = "3.0";
-          addonId = "{c228008e-9d02-4c6d-9b54-288507710fa1}";
-          url = "https://addons.mozilla.org/firefox/downloads/file/2844710/proton_vpn-3.0.xpi";
-          sha256 = "0dxfp30nnahc4j35p6fdv36bj85h4bdvh5gnxzs6kinryzqr45pb";
-          meta = {};
-        })
-        (buildFirefoxXpiAddon {
-          pname = "7tv";
-          version = "3.1.16";
-          addonId = "{ad154789-4a30-4559-9ac8-2e0efb6c4b0f}";
-          url = "https://addons.mozilla.org/firefox/downloads/file/4672494/7tv_extension-3.1.16.xpi";
-          sha256 = "sha256-uNpeVBwDyYLcy8wKtcI5geW8w9Qu9JzDPr1VIlkE1G8=";
-          meta = {};
-        })
-      ];
+      extensions = {
+        packages = with pkgs.nur.repos.rycee.firefox-addons; [
+          ublock-origin
+          proton-pass
+          (buildFirefoxXpiAddon {
+            pname = "proton-vpn";
+            version = "3.0";
+            addonId = "{c228008e-9d02-4c6d-9b54-288507710fa1}";
+            url = "https://addons.mozilla.org/firefox/downloads/file/2844710/proton_vpn-3.0.xpi";
+            sha256 = "0dxfp30nnahc4j35p6fdv36bj85h4bdvh5gnxzs6kinryzqr45pb";
+            meta = {};
+          })
+          (buildFirefoxXpiAddon {
+            pname = "7tv";
+            version = "3.1.16";
+            addonId = "{ad154789-4a30-4559-9ac8-2e0efb6c4b0f}";
+            url = "https://addons.mozilla.org/firefox/downloads/file/4672494/7tv_extension-3.1.16.xpi";
+            sha256 = "sha256-uNpeVBwDyYLcy8wKtcI5geW8w9Qu9JzDPr1VIlkE1G8=";
+            meta = {};
+          })
+        ];
+
+        # Pre-seed uBlock Origin's own filter list selection so it doesn't
+        # reset on profile rebuild. Adds uBO's and AdGuard's "Annoyances"
+        # stock lists on top of the regular defaults — these cover a lot of
+        # YouTube's overlay/anti-adblock-nag/cookie-wall cruft and are
+        # maintained upstream (unlike most ad-hoc "youtube ads" list URLs,
+        # which tend to rot within months).
+        settings = {
+          "uBlock0@raymondhill.net" = {
+            force = true;
+            settings.selectedFilterLists = [
+              "ublock-filters"
+              "ublock-badware"
+              "ublock-privacy"
+              "ublock-unbreak"
+              "ublock-quick-fixes"
+              "ublock-annoyances"
+              "adguard-annoyance"
+              "easylist"
+              "easyprivacy"
+              "urlhaus-1"
+              "plowe-0"
+            ];
+          };
+        };
+      };
 
       # -------------------------------------------------------------------------
       # Settings (about:config)
