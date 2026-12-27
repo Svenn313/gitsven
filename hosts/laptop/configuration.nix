@@ -35,6 +35,7 @@
   
   services.displayManager.noctalia-greeter.enable   = true;
   services.upower.enable                            = true;
+  services.gvfs.enable                              = true;
   services.fwupd.enable                             = true;
   services.gnome.gnome-keyring.enable               = true; # Electron apps need a system keyring
   
