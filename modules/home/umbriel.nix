@@ -68,7 +68,7 @@
       "Mod+A"     = "spawn ghostty";
       "Mod+F"     = "spawn firefox";
       "Mod+T"     = "spawn element-desktop";
-      "Mod+E"     = "spawn dolphin";
+      "Mod+E"     = "spawn luciole";
       "Mod+L"     = "spawn noctalia msg session lock";
       "Mod+Space" = "spawn noctalia msg panel-toggle launcher";
       "Mod+P"     = "spawn noctalia msg panel-toggle session";

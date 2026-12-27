@@ -13,7 +13,6 @@
     ./element.nix
     ./firefox.nix
     ./sshConfig.nix
-    ./dolphin.nix
     ./ghostty.nix
     ./battlenet.nix
     ./luciole.nix
